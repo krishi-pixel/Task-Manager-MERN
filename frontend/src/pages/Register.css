@@ -1,0 +1,56 @@
+.register-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    padding:20px;
+}
+
+.register-card{
+    width:420px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.register-card h1{
+    color:#fff;
+    text-align:center;
+    margin-bottom:8px;
+}
+
+.register-card p{
+    color:#e2e8f0;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.register-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.register-btn:hover{
+    background:#1d4ed8;
+}
+
+.login-text{
+    margin-top:20px;
+}
+
+.login-text a{
+    color:white;
+    font-weight:600;
+    text-decoration:none;
+}
